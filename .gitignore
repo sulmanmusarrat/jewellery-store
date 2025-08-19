@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Python-specific
+__pycache__/
+.venv/
+venv/
+env/
+*.pyc
+*.egg-info/
+.Python
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Build output
+/build
+/dist
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE / Editors
+.vscode/
+.idea/
+
+# Next.js specific
+.next/
